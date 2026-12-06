@@ -198,6 +198,7 @@ Tools for understanding what skills are doing at runtime.
 
 Real-world and reference implementations worth studying.
 
+- [Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner) — Gemini CLI workflows that separate public model and cost discovery from approved, prepaid creative media requests through [Giky API](https://gikyapi.com/).
 - [langchain-community tools](https://github.com/langchain-ai/langchain/tree/master/libs/community/langchain_community/tools) — Large collection of production tool implementations covering search, code execution, APIs, and more.
 - [composio-core](https://github.com/ComposioHQ/composio) — Source for Composio's 150+ agent integrations; good reference for auth-aware skill design.
 - [browser-use](https://github.com/browser-use/browser-use) — Browser automation skill for AI agents; well-structured tool interface over Playwright.
